@@ -1,0 +1,6 @@
+{
+  "name": "AI Whiteboard",
+  "description": "An AI-Powered Excalidraw-Style Video Generator using Revideo",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
